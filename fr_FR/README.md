@@ -100,7 +100,7 @@ En publiant cette déclaration, j'affirme avoir lu et adopté volontairement les
 
 Je comprends qu'il s'agit d'un engagement continu à agir avec intégrité, transparence, respect et responsabilité, et à faire des efforts raisonnables pour défendre ces principes.
 
-Ma signature, la date d'adoption et, le cas échéant, les projets concernés sont consignés dans le fichier [`signature.json`](signature.json) de ma propre copie de ce dépôt.
+Ma signature, la date d'adoption et, le cas échéant, les projets concernés sont consignés dans le fichier [`signature.json`](../signature.json) de ma propre copie de ce dépôt.
 
 ---
 
